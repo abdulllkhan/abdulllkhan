@@ -11,6 +11,8 @@ Founding Engineer at Starboard · MS Computer Engineering, New York University<b
 
 I am a founding engineer at Starboard, where I build multi-agent systems and data pipelines for logistics. My work sits where machine learning meets production engineering: agents that use tools, language models fine-tuned for document understanding, and the infrastructure that keeps them reliable. I hold an MS in Computer Engineering from New York University, where I researched hybrid quantum–classical neural networks at the Center for Quantum Information Physics.
 
+My recent projects span multi-agent reinforcement learning, with a learned interceptor-drone swarm, and medical imaging, with an entry to RSNA's knee MRI challenge on Kaggle; both are described below.
+
 I am also drawn to games, both as engineering problems, as in TicTacPro below, and at the table: I have represented NYU in contract bridge and poker.
 
 ## Experience
@@ -36,6 +38,22 @@ Built ELMS, an exposure and limit-management engine covering more than 35 millio
 End-to-end encrypted (AES-256-GCM) Web3 messaging with Ethereum and Solana wallet authentication, token-gated communities, and in-chat crypto payments, running on a real-time WebSocket layer with reconnection and delivery confirmation.
 
 Go · React · PostgreSQL · WebSockets
+
+### droneVdrone: AEGIS Interceptor Swarm
+
+[Code](https://github.com/abdulllkhan/droneVdrone) · [Paper (PDF)](https://abdulllkhan.github.io/dronevdrone_paper.pdf)
+
+AEGIS trains a swarm of interceptor drones to defend one or more points against incoming attack drones. Coordination is classical and flight is learned: a Hungarian allocator inside the environment assigns each defender an attacker, and one shared PPO policy flies every defender from a 56-dimensional ego-centric observation that does not depend on team size. In simulation the policy wins 98–100% of single-target engagements from 1v1 to 20v20 and holds 100% with zero leakers at 50v40 and when outnumbered 20v40, sizes it never trained at; a single checkpoint defends one to four protected points. I hardened it with adversarial co-training against learned attackers, which exposed and closed a kamikaze-baiting exploit, and built a sim-to-real path to CrazyFlie 2.1 nano-drones that is verified in simulation and software dry runs but has not yet flown.
+
+Python · PyTorch · PPO · NVIDIA Warp · multi-agent reinforcement learning
+
+### RSNA Knee Abnormality Detection
+
+[Code](https://github.com/abdulllkhan/RSNA) · [Paper (PDF)](https://abdulllkhan.github.io/rsna_paper.pdf) · [Competition](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection)
+
+An entry to RSNA's Kaggle challenge on knee MRI: 12 findings per study, scored by macro ROC AUC, with radiologist labels for only 58 of 4,407 training studies. The models train on labels that language models extracted from the radiology reports, and an ensemble of 15 EfficientNetV2-S models with a public 2.5D ConvNeXt-T reader scored 0.927 on the private leaderboard. Every change was gated in advance on out-of-fold and gold-study AUC; all 15 submissions kept their order from public to private, and the write-up documents which local gains transferred and which did not.
+
+Python · PyTorch · timm · DICOM
 
 ### TicTacPro
 
@@ -65,12 +83,14 @@ Python · llama.cpp · LLM red-teaming
 
 ## Writing
 
+- [AEGIS: Learning a Size-Invariant Interceptor Swarm for Drone Defense with a Classical Allocator and One Shared PPO Policy](https://abdulllkhan.github.io/dronevdrone_paper.pdf) (2026)
+- [Knee MRI Abnormality Detection with LLM-Read Report Labels: Approaches and Validation Lessons from the RSNA Kaggle Challenge](https://abdulllkhan.github.io/rsna_paper.pdf) (2026)
 - [TicTacPro: Exactly Solving a Combinatorial Piece-Placement Game and Stress-Testing Deep Q-Learning Against It](https://abdulllkhan.github.io/tictacpro.pdf) (2026)
 - [Coin-Flip Pricing in a Tournament-Winner Market](https://abdulllkhan.github.io/ipl_paper.pdf) (2026)
 
 ## Hackathons
 
-HackNYU · Kiro Hackathon (chromeControl) · Reddit Devvit (Squaris) · YQuantum · IMC Prosperity 3 · Hackfinity
+Kaggle: RSNA Knee Abnormality Detection · Kaggle: AI Agent Security, Multi-Step Tool Attacks · HackNYU · Kiro Hackathon (chromeControl) · Reddit Devvit (Squaris) · YQuantum · IMC Prosperity 3 · Hackfinity
 
 ## Education
 
