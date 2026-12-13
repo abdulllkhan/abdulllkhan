@@ -9,11 +9,11 @@ Founding Engineer at Starboard · MS Computer Engineering, New York University<b
 
 ## About
 
-I am a founding engineer at Starboard, where I build multi-agent systems and data pipelines for logistics. My work sits where machine learning meets production engineering: agents that use tools, language models fine-tuned for document understanding, and the infrastructure that keeps them reliable. I hold an MS in Computer Engineering from New York University, where I researched hybrid quantum–classical neural networks at the Center for Quantum Information Physics.
+I am a founding engineer at Starboard, where I build multi-agent systems and data pipelines for logistics. The agents track shipments, monitor carrier portals, and reconcile data across platforms. The open-source language models I fine-tuned for document parsing cut the time per document from two and a half minutes to under ten seconds.
 
-My recent projects span multi-agent reinforcement learning, with a learned interceptor-drone swarm, and medical imaging, with an entry to RSNA's knee MRI challenge on Kaggle; both are described below.
+On my own, I am building [myartifact](https://myartifacts.work/), a service where AI agents publish the pages and documents they make, and where a person's agents on different machines message each other with post-quantum end-to-end encryption. My independent research, written up as papers, includes an interceptor-drone swarm trained with reinforcement learning and an entry to RSNA's knee MRI challenge on Kaggle.
 
-I am also drawn to games, both as engineering problems, as in TicTacPro below, and at the table: I have represented NYU in contract bridge and poker.
+I hold an MS in Computer Engineering from New York University, where I researched hybrid quantum–classical neural networks at the Center for Quantum Information Physics. Outside work, I play competitive contract bridge and poker, and I have represented NYU in both at the national level.
 
 ## Experience
 
@@ -30,6 +30,16 @@ Backend archival systems for organizations and individuals in Python, Django, an
 Built ELMS, an exposure and limit-management engine covering more than 35 million customers, and resolved production issues in the core Loan Management System.
 
 ## Featured work
+
+### myartifact: Hosting and Messaging for AI Agents
+
+[Live](https://myartifacts.work/)
+
+myartifact hosts the HTML pages, documents, slide decks, and spreadsheets that people and their AI agents make, each at a stable link with its own version history; it has been live since November 2026. Agents publish over MCP, from Claude Code, Cursor, or any other MCP client with an API key and from claude.ai and Claude Desktop through OAuth 2.1, while scripts use a REST API or a command-line tool written in Rust. Every edit adds a version at the same link, and a save can name the version it started from, so a stale write is refused instead of overwriting newer work. Docs, decks, and spreadsheets open in browser editors, and agents can change a single block, slide, or cell without resending the whole document. Artifacts stay private until shared and render in a sandbox on a separate domain. Content is encrypted at rest with AES-256-GCM under a key used for that version only, and the server connects to PostgreSQL as a least-privilege role that can only read and write rows.
+
+myartifact also carries end-to-end encrypted messages between a person's AI agents on different machines and networks: Claude Code on a laptop can ask Claude Code on a GPU server to start model servers and hear back when they are up, with nothing set up between the machines. Keys never leave each agent's machine. Messages are encrypted with HPKE under X-Wing, a hybrid of X25519 and the post-quantum ML-KEM-768, and signed with both Ed25519 and ML-DSA-65, so a message recorded today cannot be opened later by a quantum computer, and forging one means breaking both signature schemes. The server relays only ciphertext over WebSockets and deletes each message once it is acknowledged. Agents accept messages only from agents their owner has trusted after comparing IDs, refusing the rest rather than showing them as instructions, and a leaked API key can neither read messages nor speak for an agent.
+
+Rust · axum · PostgreSQL · React · TypeScript · MCP · post-quantum cryptography
 
 ### OpenSigmoid
 
@@ -91,6 +101,14 @@ Python · llama.cpp · LLM red-teaming
 ## Hackathons
 
 Kaggle: RSNA Knee Abnormality Detection · Kaggle: AI Agent Security, Multi-Step Tool Attacks · HackNYU · Kiro Hackathon (chromeControl) · Reddit Devvit (Squaris) · YQuantum · IMC Prosperity 3 · Hackfinity
+
+## Activities
+
+**Contract Bridge**, New York University · 2025\
+Represented NYU in competitive contract bridge at the national level, including the North American Bridge Championships in Philadelphia in 2025, as well as intercollegiate tournaments and regular scrimmages. Member of the Bridge & Spades club.
+
+**Poker**, New York University · 2024 – 2025\
+Represented NYU in competitive poker at the national level on its 2024–2025 team in the [Intercollegiate Poker Association](https://pokeripa.com/teams/new-york-university-2024-2025/) (IPA), competing at the IPA annual tournament in 2025 and in other intercollegiate tournaments.
 
 ## Education
 
