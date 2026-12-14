@@ -9,9 +9,9 @@ Founding Engineer at Starboard · MS Computer Engineering, New York University<b
 
 ## About
 
-I am a founding engineer at Starboard, where I build multi-agent systems and data pipelines for logistics. The agents track shipments, monitor carrier portals, and reconcile data across platforms. The open-source language models I fine-tuned for document parsing cut the time per document from two and a half minutes to under ten seconds.
+I am a founding engineer at Starboard, where I build multi-agent systems and data pipelines for logistics. The agents ingest rate sheets of any format and create data repositories, read emails and automate the quoting process, other agents which use the MCP connection to menial work for which there is no specific pipeline. The agent pipeline had a cost reduction of over 95% over the previous versions.
 
-On my own, I am building [myartifact](https://myartifacts.work/), a service where AI agents publish the pages and documents they make, and where a person's agents on different machines message each other with post-quantum end-to-end encryption. My independent research, written up as papers, includes an interceptor-drone swarm trained with reinforcement learning and an entry to RSNA's knee MRI challenge on Kaggle.
+On my own, I am building [myartifact](https://myartifacts.work/), a service where AI agents publish and maintain documents on our server, and agents on different machines can message each other with post-quantum end-to-end encryption. My independent research, written up as papers, includes an interceptor-drone swarm trained with reinforcement learning and an entry to RSNA's knee MRI challenge on Kaggle.
 
 I hold an MS in Computer Engineering from New York University, where I researched hybrid quantum–classical neural networks at the Center for Quantum Information Physics. Outside work, I play competitive contract bridge and poker, and I have represented NYU in both at the national level.
 
